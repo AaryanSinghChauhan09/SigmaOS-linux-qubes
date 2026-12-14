@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-linux-qubes
 - **Description:** SigmaOS component: SigmaOS-linux-qubes
-- **Implementation:** Rust crate — 1 source file(s), ~128 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~151 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (2026-12-08)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-linux-qubes (2026-12-11)
 - **Working tree:** clean
 
 ## Connection status
