@@ -1,47 +1,30 @@
 # SigmaOS-linux-qubes Component Wiki
 
-## Overview
-SigmaOS-linux-qubes provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS component: SigmaOS-linux-qubes
 
-## Principles
-- **Single Responsibility**: Each component has a single well-defined purpose
-- **SigmaOS-linux-qubes Abstraction**: Clear abstraction over the component's APIs and functionality
-- **Fail-Fast on SigmaOS-linux-qubes Initialization Errors**: Fail-fast principle for initialization errors
-- **Deterministic SigmaOS-linux-qubes Setup**: Deterministic initialization and configuration
-- **Clear Abstraction Over SigmaOS-linux-qubes APIs**: Well-defined, clear APIs
-- **Composition over Inheritance for SigmaOS-linux-qubes extensions**: Use composition patterns for extensions
+## Component contract
 
-## Architecture
-SigmaOS-linux-qubes follows a SigmaOS-linux-qubes pattern:
-- **SigmaOS-linux-qubes Core**: Provides SigmaOS-linux-qubes support, SigmaOS-linux-qubes management, and SigmaOS-linux-qubes tracking
-- **Management**: Supports SigmaOS-linux-qubes management, SigmaOS-linux-qubes configuration, and SigmaOS-linux-qubes lifecycle
-- **Tracking**: Supports SigmaOS-linux-qubes status, SigmaOS-linux-qubes tracking, and SigmaOS-linux-qubes lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-linux-qubes configurations or unsupported SigmaOS-linux-qubes types
+- See `COMPONENT.toml` for the machine-readable contract (`provides`, `depends_on`, maturity).
 
-## API
-The component provides the following public APIs:
-- Manage a SigmaOS-linux-qubes by given configuration
-- Register a SigmaOS-linux-qubes by given name
-- Get SigmaOS-linux-qubes status and SigmaOS-linux-qubes availability
-- Track SigmaOS-linux-qubes management and SigmaOS-linux-qubes tracking
-- Error types for SigmaOS-linux-qubes failure scenarios or unsupported SigmaOS-linux-qubes types
+## Engineering principles
 
-## Test Structure (Arrange-Act-ASSERT)
-All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-linux-qubes configuration
-2. **Act**: Execute the code under test (SigmaOS-linux-qubes init, SigmaOS-linux-qubes management)
-3. **Assert**: Verify the expected SigmaOS-linux-qubes results
+SigmaOS components follow fleet-wide rules: single responsibility,
+fail-fast errors, secure defaults, SOLID/GRASP, DRY/KISS/YAGNI,
+AAA + FIRST testing, SigmaOS identity only, GPL-3.0-or-later, and
+`#![forbid(unsafe_code)]` outside kernel/driver modules.
 
-## Development
-- Follows best practices with clear abstraction boundaries
-- SigmaOS-linux-qubes initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-linux-qubes failure scenarios
-- Unit tests provided for SigmaOS-linux-qubes management and configuration
-- Integration tests for full SigmaOS-linux-qubes system with actual SigmaOS-linux-qubes integration
+## Development & verification
 
-## TODO
-- Add support for additional SigmaOS-linux-qubes types
-- Expand SigmaOS-linux-qubes capabilities (SigmaOS-linux-qubes features, SigmaOS-linux-qubes configurations, SigmaOS-linux-qubes tracking)
-- Add lifecycle features (SigmaOS-linux-qubes tracking, SigmaOS-linux-qubes lifecycle, SigmaOS-linux-qubes propagation)
-- Create integration tests with actual SigmaOS-linux-qubes systems and SigmaOS-linux-qubes integration
-- Implement SigmaOS-linux-qubes persistence and SigmaOS-linux-qubes state management
+- Run the build/test/lint gates documented in `AGENTS.md` and `README.md`
+  before committing (e.g. `cargo build`, `cargo test`,
+  `cargo clippy -- -D warnings`, `cargo fmt --check` for Rust crates).
+- Agents must read `.agents/skills/sigmaos-linux-qubes-maintenance/SKILL.md` before changing code, tests, manifests, or docs.
+
+## See Also
+
+- [Home](Home.md)
+- [SigmaOS connector](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet registry and hub
+
+---
+
+*This page summarizes registry metadata; implementation status is established from the component repository's source, CI, and release evidence.*
