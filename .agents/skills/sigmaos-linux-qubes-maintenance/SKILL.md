@@ -1,6 +1,6 @@
 ---
 name: sigmaos-linux-qubes-maintenance
-description: Maintain SigmaOS-linux-qubes (system): SigmaOS component: SigmaOS-linux-qubes
+description: "Maintain SigmaOS-linux-qubes (system): SigmaOS component: SigmaOS-linux-qubes"
 ---
 
 # SigmaOS-linux-qubes Maintenance & Parity Skill
