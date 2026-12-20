@@ -1,6 +1,6 @@
 # SigmaOS-linux-qubes
 
-SigmaOS component: SigmaOS-linux-qubes
+Linux distribution persona for SigmaOS.
 
 ## Overview
 
